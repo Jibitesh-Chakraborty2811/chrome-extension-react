@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "React Hello World Extension",
+  "version": "1.0",
+  "description": "A simple React Chrome extension",
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "Hello Extension"
+  },
+  "permissions": ["tabs"]
+}
